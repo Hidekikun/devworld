@@ -2,9 +2,26 @@
 World Changelog! Updates in Realtime!
 [END]
 [CONTENT]
+12/12
+• World clean up and optmization, removing all unused objects/scripts.
+• FIXED DOLL/TOY LOADING FREEZE!!! Should now only have less than 0.5s freeze on first load, and rest will be instant!
+• Subsidized some functions into less calls for performance, finally good to move on to the next world soon! Stay tuned! <3
+[END]
+[CONTENT]
+12/10
+• Updated Doll menus to have reset buttons to defaults (number box)
+• Updated Sync for late joiners and admin functions for doors and others, less overhead.
+[END]
+[CONTENT]
+12/03
+• Fixed grabbing for PP, no longer weird issues or noodle like
+• Fixed Menu buttons not showing correct touch, and sync
+• Updated Admin panel to actually show up for usage, can now assign guest tablet
+[END]
+[CONTENT]
 12/01 MAJOR UPDATE
 • DOLLS 4.7 IS HERE!!!!!!  SPS 3 BABY
-• Updated/overhauld doll menus and features
+• Updated/overhauled doll menus and features
 • Added New Menu main toggle for each doll (GOONING 18 PRO MAX) This functionality lets you select MULTIPLE SPS activate at once (no ghosting)
 • DID I MENTION NO MORE GHOSTING? ♥
 • Removed GHOST PP fix menu since no longer needed

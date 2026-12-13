@@ -4,12 +4,13 @@ World Changelog! Updates in Realtime!
 [CONTENT]
 12/12
 • World clean up and optmization, removing all unused objects/scripts.
-• FIXED DOLL/TOY LOADING FREEZE!!! Should now only have less than 0.5s freeze on first load, and rest will be instant!
+• Admin panel updated, included a refresh button vs waiting/back usage.
 • Subsidized some functions into less calls for performance, finally good to move on to the next world soon! Stay tuned! <3
 [END]
 [CONTENT]
-12/10
+12/11
 • Updated Doll menus to have reset buttons to defaults (number box)
+• FIXED DOLL/TOY LOADING FREEZE!!! Should now only have less than 0.5s freeze on first load, and rest will be instant!
 • Updated Sync for late joiners and admin functions for doors and others, less overhead.
 [END]
 [CONTENT]
